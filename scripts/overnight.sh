@@ -1,10 +1,10 @@
 #!/bin/bash
 # Overnight sweep: Barry on full-tier + BYO baselines on full-tier.
-# Logs to /home/jding/Barry/logs/overnight_*.log
+# Logs to /home/user/Barry/logs/overnight_*.log
 # Run order: cheap experiments first (so partial completion still gives data)
 
 set -u
-ROOT=/home/jding/Barry
+ROOT=/home/user/Barry
 LOGS=$ROOT/logs/overnight_$(date +%Y%m%d_%H%M%S)
 mkdir -p "$LOGS"
 echo "logs in $LOGS"
@@ -72,10 +72,10 @@ RES=$ROOT/results/e3_compute
   for sys in csr dcsr ppcsr; do
     BIN=$ROOT/baselines/BYO/bazel-bin/benchmarks/run_structures/run_$sys
     for ds in "${MID_TIER[@]}"; do
-      gbbs=/home/jding/dataset/bin/$ds.gbbs
+      gbbs=/home/user/dataset/bin/$ds.gbbs
       if [ ! -f "$gbbs" ]; then
         # Convert if missing.
-        $ROOT/build/barry_bin_to_gbbs /home/jding/dataset/bin/$ds.bin $gbbs \
+        $ROOT/build/barry_bin_to_gbbs /home/user/dataset/bin/$ds.bin $gbbs \
           >> "$LOGS/06_gbbs_convert.log" 2>&1
       fi
       out=$($BIN -src 0 -s -rounds 3 $gbbs 2>&1 | grep -E "^# # # (BFS|PageRank|TriangleCount|KCore|SimpleUnionCC),")

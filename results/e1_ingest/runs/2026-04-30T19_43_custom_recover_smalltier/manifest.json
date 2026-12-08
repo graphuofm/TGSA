@@ -4,7 +4,7 @@
   "tier": "custom",
   "started_utc": "2026-04-30T19:43:48.838781Z",
   "ended_utc": "2026-04-30T19:44:05.629380Z",
-  "command": "/home/jding/Barry/scripts/run_all.py e1 --datasets CollegeMsg email-Eu-core-temporal sx-mathoverflow act-mooc sx-askubuntu sx-superuser --threads 16 --trials 3 --note recover_smalltier",
+  "command": "/home/user/Barry/scripts/run_all.py e1 --datasets CollegeMsg email-Eu-core-temporal sx-mathoverflow act-mooc sx-askubuntu sx-superuser --threads 16 --trials 3 --note recover_smalltier",
   "git_sha": "",
   "datasets": [
     "CollegeMsg",

@@ -8,7 +8,7 @@
 # Run only after scripts/run_revision.sh has finished (nothing else running).
 set -u
 cd "$(dirname "$0")/.."
-BIN=/home/jding/dataset/bin
+BIN=/home/user/dataset/bin
 OUT=results/e33_matrix/tgsr_ingest_trials
 mkdir -p "$OUT"
 for c in wiki-talk-temporal tc-cadets-e3 tc-theia-e3 lanl-auth; do

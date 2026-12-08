@@ -6,7 +6,7 @@
 # refuses to accept a row whose log is empty.
 set -u
 cd "$(dirname "$0")/.."
-BIN=/home/jding/dataset/bin
+BIN=/home/user/dataset/bin
 LOG=results/revision_logs
 for c in tc-cadets-e3 tc-theia-e3 lanl-auth; do
     echo "[$(date +%H:%M:%S)] start e18cost_$c"

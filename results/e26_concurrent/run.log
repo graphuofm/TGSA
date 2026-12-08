@@ -55,7 +55,7 @@
 [e26] lg_sharded W=2 R=8  stream   2.60s =   4.33 Meps  queries=    2709 (     1041 q/s)  mismatches=0 aborts=0
 [e26] graphone   W=2 R=8  stream 0.467363s = 24.1098 Meps  queries=2218 (4745.77 q/s)  mismatches=0  archive_catchup=0.203232s
 
-[e26] all runs complete, CSV at /home/jding/Barry/results/e26_concurrent/e26.csv
+[e26] all runs complete, CSV at /home/user/Barry/results/e26_concurrent/e26.csv
 [e26] sx-askubuntu: preload=482218 stream=482219
 [e26] graphone   W=8 R=1  stream 0.0332348s = 14.5094 Meps  queries=1281 (38543.9 q/s)  mismatches=0  archive_catchup=0.00526714s
 [e26] graphone   W=8 R=4  stream 0.0268769s = 17.9417 Meps  queries=10583 (393758 q/s)  mismatches=0  archive_catchup=0.00396585s
@@ -77,4 +77,4 @@
 [e26] graphone   W=4 R=4  stream 0.631439s = 17.845 Meps  queries=1934 (3062.85 q/s)  mismatches=0  archive_catchup=0.00100994s
 [e26] graphone   W=2 R=8  stream 0.624373s = 18.047 Meps  queries=2736 (4382 q/s)  mismatches=0  archive_catchup=0.00756884s
 
-[e26] all runs complete, CSV at /home/jding/Barry/results/e26_concurrent/e26.csv
+[e26] all runs complete, CSV at /home/user/Barry/results/e26_concurrent/e26.csv

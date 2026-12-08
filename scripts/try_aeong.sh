@@ -7,7 +7,7 @@
 # $SYS_SYSROOT before defining it, which trips strict mode.
 
 set -e
-ROOT=/home/jding/Barry
+ROOT=/home/user/Barry
 NOTES=$ROOT/baselines/AeonG/BUILD_NOTES.md
 LOG=$ROOT/logs/try_aeong.log
 
@@ -17,7 +17,7 @@ LOG=$ROOT/logs/try_aeong.log
   echo
 } > "$NOTES"
 
-eval "$(/home/jding/miniconda3/bin/conda shell.bash hook)"
+eval "$(/home/user/miniconda3/bin/conda shell.bash hook)"
 
 # Make sure we have the deps Memgraph cmake will look for.
 echo "[aeong] installing memgraph deps via conda..." | tee -a "$LOG"

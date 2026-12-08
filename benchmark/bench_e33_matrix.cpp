@@ -873,7 +873,7 @@ int main(int argc, char** argv) {
 #endif
 #ifdef E33_HAVE_ROCKSDB
     else if (system == "rocksdb")
-        store.reset(new RocksStore(args.get("rocksdb_dir", "/home/jding/dataset/e33_rocksdb_" + ds), threads));
+        store.reset(new RocksStore(args.get("rocksdb_dir", "/home/user/dataset/e33_rocksdb_" + ds), threads));
 #endif
 #ifdef E33_HAVE_DUCKDB
     else if (system == "duckdb") store.reset(new DuckStore(duckdb_threads, args.get("duckdb_extra_sql", "")));

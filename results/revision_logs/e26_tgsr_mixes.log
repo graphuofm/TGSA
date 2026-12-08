@@ -7,4 +7,4 @@
 [e26] tgsr       W=4 R=4  stream  12.58s =  41.79 Meps  queries=    2103 (      167 q/s)  mismatches=0
 [e26] tgsr       W=2 R=8  stream  24.31s =  21.62 Meps  queries=    5525 (      227 q/s)  mismatches=0
 
-[e26] all runs complete, CSV at /home/jding/Barry/results/e26_concurrent/e26.csv
+[e26] all runs complete, CSV at /home/user/Barry/results/e26_concurrent/e26.csv

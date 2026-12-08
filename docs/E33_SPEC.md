@@ -5,7 +5,7 @@ each panel of the evaluation compares the same question on the same data.
 Every number in the SIGMOD paper's §7 comparison figures comes from this
 matrix. Where a system cannot express a query, the cell says so and why.
 
-## Corpora (large to small), binaries in /home/jding/dataset/bin/<name>.bin
+## Corpora (large to small), binaries in /home/user/dataset/bin/<name>.bin
 | short     | file                | events   | V      |
 |-----------|---------------------|----------|--------|
 | LANL      | lanl-auth.bin       | 1.05B    | 18K    |

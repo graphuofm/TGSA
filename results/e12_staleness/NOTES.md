@@ -70,8 +70,8 @@ different promises and the paper must make the second one.
 ## Reproduce
 
 ```
-./build/bench_e12_staleness --dataset /home/jding/dataset/bin/lanl-auth.bin \
-    --redteam /home/jding/dataset/bin/lanl-auth.redteam.tsv \
+./build/bench_e12_staleness --dataset /home/user/dataset/bin/lanl-auth.bin \
+    --redteam /home/user/dataset/bin/lanl-auth.redteam.tsv \
     --split_frac 0.99 --num_queries 100 --window_frac 0.01 --batch 200000 \
     --threads 16 --trial 1 --output e12_lanl.csv
 ```

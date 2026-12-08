@@ -10,7 +10,7 @@
 set -u
 cd "$(dirname "$0")/.."
 REPO=$PWD
-BIN=/home/jding/dataset/bin
+BIN=/home/user/dataset/bin
 LOG=$REPO/results/revision_logs
 mkdir -p "$LOG" results/e33_matrix results/e13_storage results/e18_recovery \
          results/e23_ablation results/e25_dock results/e27_shard results/e22_pipeline
@@ -60,7 +60,7 @@ for c in theia cadets; do
 done
 for c in cadets theia lanl; do
     step e18cost_${c} 7200 build/bench_e18_recovery --dataset $BIN/${FILE[$c]}.bin \
-        --mode cost --threads 8 --wal_dir /home/jding/dataset/e18_wal \
+        --mode cost --threads 8 --wal_dir /home/user/dataset/e18_wal \
         --output results/e18_recovery/cost.csv
 done
 for c in theia lanl; do
@@ -89,7 +89,7 @@ step e26_lanl  21600 python3 scripts/run_e26.py --corpora lanl-auth --mixes 8:4 
 # ---- RocksDB with its WAL on, for the durability panel
 for c in theia lanl; do
     step e24_${c} 7200 build/bench_e24_rocksdb --dataset $BIN/${FILE[$c]}.bin \
-        --windows 0.01 --samples 100 --threads 8 --dbdir /home/jding/dataset/e24_rocksdb \
+        --windows 0.01 --samples 100 --threads 8 --dbdir /home/user/dataset/e24_rocksdb \
         --output results/e24_rocksdb/e24.csv
 done
 

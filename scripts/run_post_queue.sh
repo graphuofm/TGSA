@@ -9,7 +9,7 @@
 # Each step logs to results/revision_logs/post_<name>.log.
 set -u
 cd "$(dirname "$0")/.."
-BIN=/home/jding/dataset/bin
+BIN=/home/user/dataset/bin
 LOG=results/revision_logs
 export OMP_NUM_THREADS=8
 run() { local name=$1; shift; echo "[$(date +%H:%M:%S)] start $name"; "$@" > "$LOG/post_$name.log" 2>&1; echo "[$(date +%H:%M:%S)] end   $name rc=$?"; }

@@ -11,9 +11,9 @@
 
 APPLY=0
 [ "$1" = "--apply" ] && APPLY=1
-ROOT=/home/jding/Barry
-BIN=/home/jding/dataset/bin
-RAW=/home/jding/dataset/lanl
+ROOT=/home/user/Barry
+BIN=/home/user/dataset/bin
+RAW=/home/user/dataset/lanl
 
 total=0
 report() {
@@ -54,4 +54,4 @@ if [ $APPLY -eq 1 ]; then
 else
     echo "would free ~${total} MB   (re-run with --apply)"
 fi
-df -h /home/jding | tail -1
+df -h /home/user | tail -1

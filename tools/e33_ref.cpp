@@ -10,7 +10,7 @@
 // Build (header-only, no engine link):
 //   g++ -O2 -std=c++17 -I include -I benchmark tools/e33_ref.cpp -o build/e33_ref
 // Usage:
-//   build/e33_ref --dataset /home/jding/dataset/bin/<name>.bin --outdir results/e33_matrix
+//   build/e33_ref --dataset /home/user/dataset/bin/<name>.bin --outdir results/e33_matrix
 //                 [--samples 1000] [--phases q1,q2,q3,q4]
 
 #include "common.hpp"

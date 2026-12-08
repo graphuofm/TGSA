@@ -25,7 +25,7 @@ import sys
 import time
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-BINDIR = "/home/jding/dataset/bin"
+BINDIR = "/home/user/dataset/bin"
 CORPORA = {            # short name -> .bin basename, in docs/E33_SPEC.md
     "lanl":   "lanl-auth",
     "theia":  "tc-theia-e3",
@@ -115,7 +115,7 @@ def run_matrix(system, corpus, a, csv_path, logdir):
     rc, wall = run_logged(cmd, os.path.join(logdir, f"{system}_{ds}.log"), a.dry_run)
     if system == "rocksdb" and not a.dry_run:
         # A hard stop (exit 4) or a kill leaves the on-disk DB behind.
-        for d in glob.glob(f"/home/jding/dataset/e33_rocksdb_{ds}*"):
+        for d in glob.glob(f"/home/user/dataset/e33_rocksdb_{ds}*"):
             shutil.rmtree(d, ignore_errors=True)
     if rc not in (0, 4) and not a.dry_run:
         # The harness writes its own DNF rows; a crash does not, so the cell

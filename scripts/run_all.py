@@ -29,7 +29,7 @@ from pathlib import Path
 
 ROOT      = Path(__file__).resolve().parents[1]
 BUILD     = ROOT / "build"
-DATA_BIN  = Path("/home/jding/dataset/bin")
+DATA_BIN  = Path("/home/user/dataset/bin")
 RESULTS   = ROOT / "results"
 
 # ---------------------------------------------------------------------- TIERS

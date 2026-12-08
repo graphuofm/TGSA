@@ -82,7 +82,7 @@ where the horizon actually prunes.
 ## Reproduce
 
 ```
-./build/bench_e8_attack --graph /home/jding/dataset/bin/lanl-auth \
+./build/bench_e8_attack --graph /home/user/dataset/bin/lanl-auth \
     --policy <full|cpr|random> --param P --classes 1 --threads 16 \
     --windows 0.0001,0.001,0.01,0.05,0.2,1.0 --trial 0 --output e8.csv
 ```

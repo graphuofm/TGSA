@@ -21,12 +21,12 @@ print(f"{sys.argv[4]:<16} wall={w:7.2f}s  prov_calls={pn:>10,}  rate={pn/max(w,1
 PY
 }
 run idle          'sleep 3'
-run build_j8      'rm -rf '"$SC"'/bt; cmake -S /home/jding/Barry -B '"$SC"'/bt -DCMAKE_BUILD_TYPE=Release >/dev/null 2>&1; cmake --build '"$SC"'/bt -j8 --target barry'
-run io_archive    'tar -czf '"$SC"'/a.tgz /home/jding/Barry/src /home/jding/Barry/include /home/jding/Barry/benchmark'
+run build_j8      'rm -rf '"$SC"'/bt; cmake -S /home/user/Barry -B '"$SC"'/bt -DCMAKE_BUILD_TYPE=Release >/dev/null 2>&1; cmake --build '"$SC"'/bt -j8 --target barry'
+run io_archive    'tar -czf '"$SC"'/a.tgz /home/user/Barry/src /home/user/Barry/include /home/user/Barry/benchmark'
 run analytics     'python3 -c "
 import csv,glob
 n=0
-for f in glob.glob(\"/home/jding/Barry/results/*/*.csv\"):
+for f in glob.glob(\"/home/user/Barry/results/*/*.csv\"):
     for r in csv.reader(open(f)): n+=len(r)
 print(n)"'
 run git_ops       'git status >/dev/null && git log --stat >/dev/null && git diff HEAD~1 >/dev/null'

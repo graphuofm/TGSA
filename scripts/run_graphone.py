@@ -61,7 +61,7 @@ REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 G64 = os.path.join(REPO, "baselines", "graphone", "build", "graphone64")
 G32 = os.path.join(REPO, "baselines", "graphone", "build", "graphone32")
 CONV = os.path.join(REPO, "build", "barry_bin_to_graphone")
-DEFAULT_BINDIR = "/home/jding/dataset/bin"
+DEFAULT_BINDIR = "/home/user/dataset/bin"
 
 PATTERNS = {
     "batch_update_sec": re.compile(r"Batch Update Time = ([0-9.eE+-]+)"),
@@ -295,7 +295,7 @@ def main():
     ap.add_argument("--out", required=True)
     ap.add_argument("--bindir", default=DEFAULT_BINDIR,
                     help="directory holding <corpus>.bin (default %(default)s)")
-    ap.add_argument("--scratch", default="/home/jding/dataset/graphone")
+    ap.add_argument("--scratch", default="/home/user/dataset/graphone")
     ap.add_argument("--threads", type=int, default=8)
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--timeout", type=int, default=3600,
